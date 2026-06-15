@@ -1,0 +1,124 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column; /* Organiza o conteúdo em formato de pilha (topo, meio, rodapé) */
+    background-color: #f8f9fa;
+    color: #212529;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Faz a nossa área de conteúdo principal crescer e empurrar o footer para baixo */
+#telaSistema {
+    flex: 1 0 auto; /* O sistema vai expandir o quanto puder */
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1; /* Garante que o miolo do app empurre o rodapé */
+}
+
+.rodape-custom {
+    flex-shrink: 0; /* Impede o rodapé de achatar */
+    background-color: #ffffff;
+    border-color: #e2e8f0 !important;
+}
+
+/* Ajuste das métricas para o Modo Escuro */
+body.dark-mode .border-start {
+    border-color: #334155 !important;
+}
+/* --- RESET E AJUSTES DE FLUXO --- */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* --- CONFIGURAÇÕES DO MODO CLARO (PADRÃO) --- */
+/* ================================================================= */
+/* CONFIGURAÇÃO PADRÃO (MODO CLARO) */
+/* ================================================================= */
+body {
+    background-color: #f8f9fa;
+    color: #212529;
+    transition: background-color 0.3s, color 0.3s;
+}
+.painel-card { background-color: #ffffff; }
+.titulo-aba { color: #212529; }
+.tabela-custom-tema th { background-color: #f1f5f9; color: #475569; }
+
+/* ================================================================= */
+/* CONFIGURAÇÃO INTERFACES MODO ESCURO (DARK MODE) */
+/* ================================================================= */
+/* ================================================================= */
+/* CONFIGURAÇÃO INTERFACES MODO ESCURO (DARK MODE) - CORRIGIDO */
+/* ================================================================= */
+body.dark-mode {
+    background-color: #0f172a !important;
+    color: #f8fafc !important;
+}
+
+/* Força os cards, caixas e o cabeçalho a ficarem escuros */
+body.dark-mode .card, 
+body.dark-mode .painel-card,
+body.dark-mode header,
+body.dark-mode .rodape-custom {
+    background-color: #1e293b !important;
+    border-color: #334155 !important;
+}
+
+/* --- SOLUÇÃO DOS CONFLITOS DE LETRAS SUMINDO --- */
+
+/* 1. Força os textos comuns, títulos e links do menu a ficarem brancos/claros */
+body.dark-mode h1, 
+body.dark-mode h2, 
+body.dark-mode h3, 
+body.dark-mode h4,
+body.dark-mode label,
+body.dark-mode .nav-link,
+body.dark-mode .link-body-emphasis,
+body.dark-mode strong {
+    color: #f8fafc !important;
+}
+
+/* 2. Mantém o link ativo do menu destacado em azul ou verde se preferir */
+body.dark-mode .nav-link.link-secondary {
+    color: #3b82f6 !important; 
+}
+
+/* 3. Garante que os textos secundários/mutados fiquem em um cinza bem legível */
+body.dark-mode .text-muted,
+body.dark-mode .text-secondary,
+body.dark-mode .text-muted-custom,
+body.dark-mode .opacity-75,
+body.dark-mode .opacity-50 {
+    color: #94a3b8 !important;
+}
+
+/* 4. Correção total da Tabela no Modo Escuro */
+body.dark-mode .tabela-custom-tema {
+    color: #cbd5e1 !important;
+}
+
+body.dark-mode .tabela-custom-tema th {
+    background-color: #334155 !important;
+    color: #f1f5f9 !important; /* Texto do cabeçalho da tabela */
+    border-bottom: 2px solid #475569 !important;
+}
+
+body.dark-mode .tabela-custom-tema td {
+    color: #e2e8f0 !important; /* Texto das linhas da tabela */
+    border-color: #334155 !important;
+}
+
+/* Altera a cor do link do rodapé */
+body.dark-mode .rodape-custom div {
+    color: #f8fafc !important;
+}

@@ -1,0 +1,18 @@
+# Ambientes virtuais do Python
+venv/
+.venv/
+env/
+
+# Arquivos gerados pelo cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configurações de IDEs (VS Code, PyCharm, etc.)
+.vscode/
+.idea/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>SwiftDesk</title>
+</head>
+<body>
+
+    <div id="telaLogin" class="d-flex min-vh-100 w-100 p-0 m-0 bg-white">
+        
+        <div class="flex-grow-1 d-none d-md-flex flex-column justify-content-between p-5 text-white painel-visual-login" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); position: relative; overflow: hidden;">
+            <div style="position: absolute; width: 700px; height: 700px; background: radial-gradient(circle, rgba(13,110,253,0.12) 0%, rgba(0,0,0,0) 70%); top: -200px; right: -200px; pointer-events: none;"></div>
+            
+            <div class="d-flex align-items-center gap-2 mt-2" style="z-index: 2;">
+                <span class="badge bg-primary px-3 py-2 rounded-pill fw-semibold" style="font-size: 0.75rem;">v2.4 Ativa</span>
+                <span class="text-white-50 small" style="font-size: 0.8rem;">Automated Ticket Routing</span>
+            </div>
+
+            <div class="my-auto ps-5" style="max-width: 680px; z-index: 2;">
+                <h2 class="display-5 fw-bold mb-4 text-white lh-sm">Acelere o suporte interno com <span class="text-primary" style="background: linear-gradient(to right, #60a5fa, #3b82f6); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">Inteligência Artificial</span>.</h2>
+                <p class="fs-5 text-white-50 lh-base" style="font-size: 1.1rem;">O SwiftDesk analisa as palavras-chave dos seus problemas e despacha automaticamente para a equipe certa em menos de 1 segundo.</p>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center text-white-50 small" style="z-index: 2; font-size: 0.8rem;">
+                <span>© 2026 SwiftDesk Inc.</span>
+                <div class="d-flex gap-3">
+                    <a href="#" class="text-white-50 text-decoration-none">Termos</a>
+                    <a href="#" class="text-white-50 text-decoration-none">Privacidade</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex align-items-center justify-content-center p-5 bg-white" style="width: 100%; max-width: 540px; min-height: 100vh; box-shadow: -10px 0 30px rgba(0,0,0,0.02); z-index: 5;">
+            <div class="w-100" style="max-width: 360px;">
+                <div class="mb-5">
+                    <h1 class="fw-bold text-primary mb-1" style="font-size: 2.2rem; letter-spacing: -1px;">SwiftDesk</h1>
+                    <p class="text-muted small">Central de Triagem Inteligente de TI</p>
+                </div>
+                
+                <form id="formLoginReal">
+                    <div class="mb-3">
+                        <label for="loginEmail" class="form-label fw-semibold text-dark small">E-mail Corporativo</label>
+                        <input type="email" class="form-control form-control-lg bg-light border-0 px-3 fs-6" id="loginEmail" placeholder="nome.sobrenome@empresa.com" style="border-radius: 10px; height: 48px;" required>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <label for="loginSenha" class="form-label fw-semibold text-dark small mb-0">Senha de Acesso</label>
+                            <a href="#" class="text-decoration-none small fw-medium" style="font-size: 0.8rem;">Esqueceu a senha?</a>
+                        </div>
+                        <input type="password" class="form-control form-control-lg bg-light border-0 px-3 fs-6" id="loginSenha" placeholder="Digite sua senha" style="border-radius: 10px; height: 48px;" required>
+                    </div>
+                    <div class="mb-4 form-check">
+                        <input type="checkbox" class="form-check-input" id="lembrarMe">
+                        <label class="form-check-label text-muted small" for="lembrarMe" style="font-size: 0.8rem;">Manter conectado neste dispositivo</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg w-100 fw-bold fs-6 border-0 shadow-sm" style="border-radius: 10px; height: 48px; background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);">
+                        Entrar no Painel 🔐
+                    </button>
+                </form>
+
+                <div class="mt-5 text-center">
+                    <span class="text-muted small" style="font-size: 0.8rem;">Precisa de ajuda? <a href="#" class="text-decoration-none fw-medium">Contatar Suporte</a></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="telaSistema" class="d-none">
+        <header class="p-3 mb-3 border-bottom bg-white shadow-sm"> 
+            <div class="container"> 
+                <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start"> 
+                    <a href="/" class="d-flex align-items-center mb-2 mb-lg-0 link-body-emphasis text-decoration-none me-3"> 
+                        <span class="fs-4 fw-bold text-primary">SwiftDesk</span>
+                    </a> 
+                    
+                    <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0"> 
+                        <li><a href="#" id="btnMenuVisaoGeral" class="nav-link px-2 link-secondary fw-bold">Visão Geral</a></li> 
+                        <li><a href="#" id="btnMenuChamados" class="nav-link px-2 link-body-emphasis">Chamados</a></li> 
+                        <li><a href="#" class="nav-link px-2 link-body-emphasis">Configurações</a></li> 
+                    </ul> 
+                    
+                    <form class="col-12 col-lg-auto mb-3 mb-lg-0 me-lg-3" role="search"> 
+                        <input type="search" class="form-control" placeholder="Buscar chamado..." aria-label="Search"> 
+                    </form> 
+                    
+                    <div class="form-check form-switch me-3 d-flex align-items-center">
+                        <input class="form-check-input style-switch" type="checkbox" id="switchDarkMode" onclick="alternarDarkMode()">
+                        <label class="form-check-label text-secondary small ms-2" for="switchDarkMode" id="labelDarkMode">Escuro</label>
+                    </div>
+                    
+                    <button type="button" class="btn btn-sm btn-outline-danger fw-semibold me-3 px-3 rounded-pill" onclick="fazerLogout()">
+                        Sair
+                    </button>
+                    
+                    <div class="dropdown text-end"> 
+                        <a href="#" class="d-block link-body-emphasis text-decoration-none dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"> 
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop" alt="mdo" width="32" height="32" class="rounded-circle"> 
+                        </a> 
+                        <ul class="dropdown-menu dropdown-menu-end text-small shadow"> 
+                            <li><a class="dropdown-item" href="#">Meu Perfil</a></li> 
+                            <li><a class="dropdown-item" href="#">Configurações</a></li> 
+                            <li><hr class="dropdown-divider"></li> 
+                            <li><a class="dropdown-item" href="#" onclick="fazerLogout()">Sair</a></li> 
+                        </ul> 
+                    </div> 
+                </div> 
+            </div> 
+        </header>
+
+        <main class="container my-4">
+            
+            <div id="abaVisaoGeral" class="row g-4">
+                <div class="col-md-5">
+                    <div class="card shadow-sm border-0 p-4 bg-white">
+                        <h3 class="fs-4 fw-bold text-dark mb-3">Abrir Novo Chamado</h3>
+                        <form id="formChamado">
+                            <div class="mb-3">
+                                <label for="assunto" class="form-label fw-semibold text-secondary small">Assunto Curto</label>
+                                <input type="text" class="form-control" id="assunto" placeholder="Ex: VPN não conecta" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="setor" class="form-label fw-semibold text-secondary small">Seu Setor / Departamento</label>
+                                <select class="form-select" id="setor" required>
+                                    <option value="" selected disabled>Selecione seu setor...</option>
+                                    <option value="Financeiro">Financeiro</option>
+                                    <option value="Recursos Humanos">Recursos Humanos</option>
+                                    <option value="Comercial / Vendas">Comercial / Vendas</option>
+                                    <option value="Operações / Logística">Operações / Logística</option>
+                                    <option value="Tecnologia da Informação">Tecnologia da Informação (TI)</option>
+                                    <option value="Marketing / Comunicação">Marketing / Comunicação</option>
+                                    <option value="Jurídico">Jurídico</option>
+                                    <option value="Atendimento ao Cliente / SAC">Atendimento ao Cliente / SAC</option>
+                                    <option value="Diretoria / Presidência">Diretoria / Presidência</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="descricao" class="form-label fw-semibold text-secondary small">Descrição Detalhada</label>
+                                <textarea class="form-control" id="descricao" rows="4" placeholder="Digite aqui o que aconteceu." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100 fw-bold py-2">Enviar Chamado 🚀</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-md-7">
+                    <div class="card shadow-sm border-0 p-4 bg-white h-100">
+                        <h3 class="fs-4 fw-bold text-dark mb-3">Painel de Triagem Inteligente</h3>
+                        <div id="aguardandoChamado" class="text-center py-5">
+                            <div class="text-muted fs-1 mb-2">📥</div>
+                            <p class="text-secondary">Aguardando o envio de um chamado...</p>
+                        </div>
+                        <div id="resultadoTriagem" class="d-none">
+                            <div class="alert alert-success d-flex align-items-center" role="alert">
+                                <div><strong>Sucesso!</strong> Chamado registrado.</div>
+                            </div>
+                            <div class="border rounded p-3 bg-light mb-3">
+                                <div class="row g-3">
+                                    <div class="col-6">
+                                        <span class="text-muted small d-block">CATEGORIA ATRIBUÍDA</span>
+                                        <span id="resCategoria" class="fw-bold text-dark fs-5">-</span>
+                                    </div>
+                                    <div class="col-6">
+                                        <span class="text-muted small d-block">PRIORIDADE DEFINIDA</span>
+                                        <span id="resPrioridade" class="badge bg-secondary fs-6 mt-1">-</span>
+                                    </div>
+                                    <div class="col-12 border-top pt-2">
+                                        <span class="text-muted small d-block">EQUIPE DE DESTINO</span>
+                                        <span id="resEquipe" class="fw-bold text-primary">-</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-end mb-2">
+                                <button type="button" id="btnDev" class="btn btn-sm btn-outline-secondary" onclick="alternarModoDev()">Visualizar JSON 🛠️</button>
+                            </div>
+                            <div id="caixaJson" class="card bg-dark text-white p-3 font-monospace small d-none">
+                                <pre id="jsonLog" class="margin-0 mt-2 text-info"></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="abaChamados" class="row g-4 d-none">
+    <div class="col-12">
+        <div class="card shadow-sm border-0 p-4 painel-card">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="fs-4 fw-bold titulo-aba m-0">Todos os Chamados Triados</h3>
+                <button class="btn btn-sm btn-outline-primary fw-semibold" onclick="carregarChamadosDoServidor()">Atualizar Lista 🔄</button>
+            </div>
+            
+            <div class="table-responsive">
+                <table class="table table-hover align-middle tabela-custom-tema" id="tabelaChamadosPrincipal">
+                    <thead>
+                        <tr>
+                            <th style="width: 10%">ID</th>
+                            <th style="width: 15%">Data/Hora</th>
+                            <th style="width: 25%">Assunto / Descrição</th>
+                            <th style="width: 15%">Setor</th>
+                            <th style="width: 15%">Categoria IA</th>
+                            <th style="width: 20%">Equipe Destino</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabelaChamadosCorpo">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+                <div class="col-12">
+                    <div class="card shadow-sm border-0 p-3 painel-card text-center">
+                        <div class="d-flex flex-column flex-md-row justify-content-around align-items-center gap-3">
+                            <div>
+                                <span class="text-muted-custom small d-block">Tempo Médio de Triagem</span>
+                                <strong class="fs-5 text-primary">⚡ &lt; 1 segundo</strong>
+                            </div>
+                            <div class="border-start d-none d-md-block" style="height: 40px; border-color: #e2e8f0;"></div>
+                            <div>
+                                <span class="text-muted-custom small d-block">Precisão da IA</span>
+                                <strong class="fs-5 text-success">🎯 98.4%</strong>
+                            </div>
+                            <div class="border-start d-none d-md-block" style="height: 40px; border-color: #e2e8f0;"></div>
+                            <div>
+                                <span class="text-muted-custom small d-block">Status do Servidor Python</span>
+                                <strong class="fs-5 text-info">🟢 Online (Flask)</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div> ```
+
+       </main>
+    </div> <footer class="text-center py-3 border-top mt-auto rodape-custom">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+            <span class="small text-muted-custom">© 2026 SwiftDesk Platform. Todos os direitos reservados.</span>
+            <div class="fw-bold fs-6">
+                Desenvolvido por <span class="badge bg-primary text-white px-3 py-2 ms-1 meu-nome-destaque">FABIAN MIGUEL🚀</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
